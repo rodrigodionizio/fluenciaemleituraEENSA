@@ -1,5 +1,9 @@
 # 💣 Explosão de Leitura - EENSA
 
+<!-- site-links -->
+> **[Case completo no site](https://rodrigodionizio.com.br/portfolio/fluencia-em-leitura/)** · Autor: [Rodrigo Dionízio](https://rodrigodionizio.com.br) — sites, sistemas, redes e automação para pequenos negócios.
+
+
 <div align="center">
 
 ![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=for-the-badge&logo=react&logoColor=white)
